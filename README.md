@@ -1,7 +1,7 @@
-<h1 align="center">Hi, I'm Lucas 👋</h1>
+<h1 align="center">👋 Hi, I'm Lucas</h1>
 
 <p align="center">
-  💻 Web development learner • 🛠️ IT Support / Helpdesk • 🚀 Building projects to improve every day
+  💻 Web Development Learner • 🛠️ IT Support / Helpdesk • 🚀 Building projects to improve every day
 </p>
 
 <p align="center">
@@ -17,28 +17,29 @@
 
 ## 👋 About Me
 
-I'm Lucas, currently focused on web development and IT support.
+I'm Lucas, currently focused on **web development** and **IT support**.
 
 I like working on small but useful projects, especially when they help me learn something new or solve a real problem.  
-I’m also building my skills around helpdesk, troubleshooting, user support and professional IT environments.
+I’m also building my skills around **helpdesk**, **troubleshooting**, **user support** and professional IT environments.
 
-I enjoy learning by doing: testing ideas, breaking things, fixing them, and improving the project step by step.
+I enjoy learning by doing: testing ideas, breaking things, fixing them, and improving the project step by step. ⚙️
 
 ---
 
 ## 🎯 What I'm Working On
 
-- Improving my web development skills
-- Building simple tools and useful web apps
-- Working on my GitHub projects and documentation
-- Strengthening my IT support knowledge
-- Practicing troubleshooting in real-world scenarios
+- 🌐 Improving my web development skills
+- 🧰 Building simple tools and useful web apps
+- 📁 Working on my GitHub projects and documentation
+- 🛠️ Strengthening my IT support knowledge
+- 🔍 Practicing troubleshooting in real-world scenarios
+- 🚀 Learning by building practical projects
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Web Development
+### 🌐 Web Development
 
 <p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" />
@@ -48,7 +49,7 @@ I enjoy learning by doing: testing ideas, breaking things, fixing them, and impr
   <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" />
 </p>
 
-### Programming & Tools
+### 🧑‍💻 Programming & Tools
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
@@ -57,7 +58,7 @@ I enjoy learning by doing: testing ideas, breaking things, fixing them, and impr
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white" />
 </p>
 
-### IT Support
+### 🖥️ IT Support
 
 <p>
   <img src="https://img.shields.io/badge/Windows-0078D4?style=flat&logo=windows&logoColor=white" />
@@ -72,33 +73,33 @@ I enjoy learning by doing: testing ideas, breaking things, fixing them, and impr
 
 ## 🧰 IT Skills
 
-- Windows environment: installation, configuration and troubleshooting
-- Microsoft 365 environment: Outlook, Teams, OneDrive, Word, Excel and user support
-- Basic Active Directory knowledge: users, groups, passwords and permissions
-- First-level troubleshooting for software, hardware and network issues
-- Ticket handling: understanding the issue, documenting actions and escalating when needed
-- Remote support and user assistance
+- 🖥️ Windows environment: installation, configuration and troubleshooting
+- 📦 Microsoft 365 environment: Outlook, Teams, OneDrive, Word, Excel and user support
+- 👥 Basic Active Directory knowledge: users, groups, passwords and permissions
+- 🔍 First-level troubleshooting for software, hardware and network issues
+- 🎫 Ticket handling: understanding the issue, documenting actions and escalating when needed
+- 🧑‍💻 Remote support and user assistance
 
 ---
 
 ## 🚀 Projects I Like Building
 
-- Productivity tools
-- Resale and listing generators
-- Dashboards and management interfaces
-- Portfolio websites
-- Small automation scripts
-- Simple web apps with a clean interface
+- 🧾 Productivity tools
+- 🛍️ Resale and listing generators
+- 📊 Dashboards and management interfaces
+- 🌐 Portfolio websites
+- 🤖 Small automation scripts
+- ✨ Simple web apps with a clean interface
 
 ---
 
 ## 📚 Currently Learning
 
 ```txt
-React
-Next.js
-Python automation
-IT support workflows
-Networking basics
-Active Directory
-Professional helpdesk tools
+⚛️ React
+▲ Next.js
+🐍 Python automation
+🛠️ IT support workflows
+🌐 Networking basics
+👥 Active Directory
+🎫 Professional helpdesk tools
