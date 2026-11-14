@@ -1,7 +1,7 @@
 <h1 align="center">👋 Hi, I'm Lucas</h1>
 
 <p align="center">
-  💻 Web Development Learner • 🛠️ IT Support / Helpdesk • 🚀 Building projects to improve every day
+  🛠️ IT Support Technician • 💻 Developer • ⚡ Building tools that make work easier
 </p>
 
 <p align="center">
@@ -17,23 +17,24 @@
 
 ## 👋 About Me
 
-I'm Lucas, currently focused on **web development** and **IT support**.
+I'm Lucas, an IT Support Technician who enjoys building tools and learning new technologies.
 
-I like working on small but useful projects, especially when they help me learn something new or solve a real problem.  
-I’m also building my skills around **helpdesk**, **troubleshooting**, **user support** and professional IT environments.
+Most of my days are spent helping users, troubleshooting issues, and working with Microsoft 365 environments. Outside of that, I enjoy developing small projects that solve real problems, automate repetitive tasks, or simply make everyday work a little easier.
 
-I enjoy learning by doing: testing ideas, breaking things, fixing them, and improving the project step by step. ⚙️
+I'm particularly interested in user support, automation, web development, and productivity tools. I like learning by building, experimenting with new ideas, and continuously improving my skills through practical projects.
+
+Whether it's fixing a technical issue, creating a dashboard, or developing a useful tool, I enjoy finding simple and effective solutions.
 
 ---
 
-## 🎯 What I'm Working On
+## 🎯 What I'm Currently Working On
 
-- 🌐 Improving my web development skills
-- 🧰 Building simple tools and useful web apps
-- 📁 Working on my GitHub projects and documentation
-- 🛠️ Strengthening my IT support knowledge
-- 🔍 Practicing troubleshooting in real-world scenarios
-- 🚀 Learning by building practical projects
+- 🚀 Building tools to improve productivity and simplify daily tasks
+- 🌐 Improving my React and Next.js skills
+- 📊 Learning more about Power BI and data visualization
+- 🛠️ Expanding my Microsoft 365 and IT support expertise
+- 🤖 Exploring automation with Python
+- 📁 Continuously improving my projects and GitHub portfolio
 
 ---
 
@@ -43,7 +44,7 @@ I enjoy learning by doing: testing ideas, breaking things, fixing them, and impr
 
 <p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black" />
   <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" />
@@ -58,38 +59,68 @@ I enjoy learning by doing: testing ideas, breaking things, fixing them, and impr
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white" />
 </p>
 
-### 🖥️ IT Support
+### 🖥️ IT & Productivity
 
 <p>
   <img src="https://img.shields.io/badge/Windows-0078D4?style=flat&logo=windows&logoColor=white" />
   <img src="https://img.shields.io/badge/Microsoft_365-D83B01?style=flat&logo=microsoftoffice&logoColor=white" />
-  <img src="https://img.shields.io/badge/Active_Directory-Basics-2F80ED?style=flat" />
-  <img src="https://img.shields.io/badge/Networking-Basics-2F80ED?style=flat" />
+  <img src="https://img.shields.io/badge/Active_Directory-2F80ED?style=flat" />
   <img src="https://img.shields.io/badge/Helpdesk-Support-4CAF50?style=flat" />
   <img src="https://img.shields.io/badge/Ticketing-ITSM-7952B3?style=flat" />
 </p>
 
+### 🧰 Business & Knowledge Tools
+
+<p>
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/Elium-Knowledge_Management-0066CC?style=flat" />
+</p>
+
 ---
 
-## 🧰 IT Skills
+## 💼 Professional Skills
 
-- 🖥️ Windows environment: installation, configuration and troubleshooting
-- 📦 Microsoft 365 environment: Outlook, Teams, OneDrive, Word, Excel and user support
-- 👥 Basic Active Directory knowledge: users, groups, passwords and permissions
-- 🔍 First-level troubleshooting for software, hardware and network issues
-- 🎫 Ticket handling: understanding the issue, documenting actions and escalating when needed
-- 🧑‍💻 Remote support and user assistance
+### 🖥️ Microsoft 365 Ecosystem
+- Administration and user support
+- Outlook, Teams, OneDrive and Office applications
+- User account management
+
+### 🔐 Identity & Access Management
+- Active Directory
+- Permissions and group management
+
+### 🎫 IT Support & Operations
+- User assistance
+- Incident troubleshooting
+- Ticket handling and escalation
+- Remote support
+
+### ⚙️ Systems
+- Windows administration
+- Workstation deployment and configuration
+
+### ⚡ Automation & Productivity
+- Workflow optimization
+- Internal productivity tools
+- Python scripting
+- Process improvement
+
+### 🧰 Business & Knowledge Tools
+- Power BI
+- Elium
+- Data visualization
+- Knowledge management
 
 ---
 
 ## 🚀 Projects I Like Building
 
 - 🧾 Productivity tools
-- 🛍️ Resale and listing generators
-- 📊 Dashboards and management interfaces
-- 🌐 Portfolio websites
 - 🤖 Small automation scripts
-- ✨ Simple web apps with a clean interface
+- 📊 Dashboards and reporting tools
+- 🎫 Helpdesk utilities
+- 🌐 Web applications
+- ⚡ Tools that simplify everyday work
 
 ---
 
@@ -98,8 +129,9 @@ I enjoy learning by doing: testing ideas, breaking things, fixing them, and impr
 ```txt
 ⚛️ React
 ▲ Next.js
-🐍 Python automation
-🛠️ IT support workflows
-🌐 Networking basics
+🐍 Python Automation
+📊 Power BI
+⚡ Process Automation
+🛠️ Microsoft 365 Administration
 👥 Active Directory
-🎫 Professional helpdesk tools
+🎫 Professional Helpdesk Tools
